@@ -325,10 +325,30 @@ img, svg { display: block; max-width: 100%; }
 .footer-row {
   display: flex;
   align-items: center;
-  gap: 12px;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.footer-left, .footer-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   flex-wrap: wrap;
 }
 .footer-row .dot { color: var(--ink-soft); opacity: 0.5; }
+.footer-brand {
+  color: var(--forest);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 160ms ease;
+}
+.footer-brand:hover { border-bottom-color: var(--forest); }
+.footer-url { color: var(--ink-soft); font-size: 13px; }
+@media (max-width: 640px) {
+  .footer-row { justify-content: flex-start; gap: 10px; }
+  .footer-right { width: 100%; }
+}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 800px) {
