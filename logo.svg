@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80">
+  <text x="0" y="58" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="56" fill="#2d4a3e" letter-spacing="-0.5">Gut</text>
+  <g transform="translate(132,12)" fill="#2d4a3e" stroke="#2d4a3e">
+    <path d="M2 4 H22 a14 14 0 0 1 0 28 H10 V58 H2 Z" stroke="none"/>
+    <path d="M10 12 H22 a6 6 0 0 1 0 12 H10 Z" fill="#f5f2ed" stroke="none"/>
+    <path d="M16 32 L36 58 H26 L10 36 Z" stroke="none"/>
+    <line x1="6" y1="40" x2="30" y2="64" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="172" y="58" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="56" fill="#2d4a3e" letter-spacing="-0.5">eno</text>
+</svg>

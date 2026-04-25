@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GutReno — Your gut, finally understood.</title>
+<meta name="description" content="Evidence-based gut health and microbiome science — explained clearly, for patients and clinicians alike. Founded by a practicing Colon & Rectal Surgeon." />
+<meta name="theme-color" content="#2d4a3e" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="GutReno — Your gut, finally understood." />
+<meta property="og:description" content="Evidence-based gut health and microbiome science. Founded by a practicing Colon & Rectal Surgeon." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://gutreno.com" />
+<meta property="og:image" content="https://gutreno.com/og.png" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="GutReno — Your gut, finally understood." />
+<meta name="twitter:description" content="Evidence-based gut health and microbiome science." />
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+<!-- Fonts: serif display + clean sans body -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<header class="site-header" aria-label="Site header">
+  <div class="container header-row">
+    <a href="/" class="logo-link" aria-label="GutReno home">
+      <!-- Inline logo: Gut + Reno with custom Rx replacing the R -->
+      <svg class="logo" viewBox="0 0 360 80" role="img" aria-label="GutReno logo">
+        <title>GutReno</title>
+        <text x="0" y="58" class="logo-word">Gut</text>
+        <!-- custom Rx glyph: classical R with diagonal stroke through the leg -->
+        <g transform="translate(132,12)" class="logo-rx" aria-hidden="true">
+          <!-- R body -->
+          <path d="M2 4 H22 a14 14 0 0 1 0 28 H10 V58 H2 Z" />
+          <!-- R bowl inner -->
+          <path d="M10 12 H22 a6 6 0 0 1 0 12 H10 Z" class="logo-rx-cut" />
+          <!-- R leg -->
+          <path d="M16 32 L36 58 H26 L10 36 Z" />
+          <!-- prescription cross stroke through leg -->
+          <line x1="6" y1="40" x2="30" y2="64" stroke-width="4" stroke-linecap="round" />
+        </g>
+        <text x="172" y="58" class="logo-word">eno</text>
+      </svg>
+    </a>
+    <span class="badge" role="text">Founded by a practicing Colon &amp; Rectal Surgeon</span>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="eyebrow">Pre-launch &middot; Coming soon</p>
+    <h1 class="display">Your gut, <em>finally</em> understood.</h1>
+    <p class="lede">Evidence-based gut health and microbiome science — explained clearly, for patients and clinicians alike.</p>
+
+    <form class="capture" id="capture-form" action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST" novalidate>
+      <label for="email" class="capture-label">Be the first to know when we launch</label>
+      <div class="capture-row">
+        <input
+          type="email"
+          name="email"
+          id="email"
+          required
+          autocomplete="email"
+          placeholder="you@domain.com"
+          aria-label="Email address"
+        />
+        <button type="submit" class="btn-primary">Notify me</button>
+      </div>
+      <p class="capture-note">No spam. Just gut-level good content.</p>
+      <p class="capture-success" id="capture-success" hidden>You&rsquo;re on the list. We&rsquo;ll be in touch.</p>
+    </form>
+  </div>
+  <div class="hero-grain" aria-hidden="true"></div>
+</section>
+
+<section class="pillars" aria-label="What GutReno offers">
+  <div class="container pillars-grid">
+
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 26 V6 H14 a5 5 0 0 1 0 10 H6" />
+          <path d="M14 16 L22 26" />
+          <circle cx="24" cy="8" r="3" />
+        </svg>
+      </div>
+      <h3>Current science</h3>
+      <p>Peer-reviewed microbiome research translated into plain language for patients and providers.</p>
+    </article>
+
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 8 h22" />
+          <path d="M7 8 v18 a2 2 0 0 0 2 2 h14 a2 2 0 0 0 2 -2 V8" />
+          <path d="M12 4 h8 v4 h-8 z" />
+          <path d="M16 14 v8 M12 18 h8" />
+        </svg>
+      </div>
+      <h3>Tools &amp; guides</h3>
+      <p>Interactive tools, curated product recommendations, and practical guides for a healthier gut.</p>
+    </article>
+
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="12" r="4" />
+          <circle cx="22" cy="14" r="3" />
+          <path d="M4 26 c0-4 3-7 7-7 s7 3 7 7" />
+          <path d="M18 26 c0-3 2-5 4-5 s4 2 4 5" />
+        </svg>
+      </div>
+      <h3>Expert community</h3>
+      <p>A trusted space for patients and healthcare providers to learn, ask, and connect.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="about">
+  <div class="container about-inner">
+    <div class="about-mark" aria-hidden="true">
+      <svg viewBox="0 0 60 80" class="rx-mark">
+        <g class="logo-rx">
+          <path d="M6 6 H32 a18 18 0 0 1 0 36 H18 V74 H6 Z" />
+          <path d="M18 18 H32 a8 8 0 0 1 0 16 H18 Z" class="logo-rx-cut" />
+          <path d="M26 42 L52 74 H40 L18 46 Z" />
+          <line x1="10" y1="50" x2="42" y2="78" stroke-width="6" stroke-linecap="round" />
+        </g>
+      </svg>
+    </div>
+    <div class="about-copy">
+      <h2 class="section-title">A reliable, science-backed resource.</h2>
+      <p>GutReno was created to cut through the noise in the gut health space. As a practicing colorectal surgeon, I see firsthand how much misinformation exists — and how much patients and providers need a reliable, science-backed resource.</p>
+      <p>That&rsquo;s what this is.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>GutReno.com</span>
+    <span class="dot" aria-hidden="true">&middot;</span>
+    <span>Coming Soon</span>
+    <span class="dot" aria-hidden="true">&middot;</span>
+    <span>&copy; 2025</span>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
