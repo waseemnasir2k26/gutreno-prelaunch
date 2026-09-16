@@ -2,6 +2,10 @@
 
 Static coming-soon page for **GutReno.com** — a gut health and microbiome education platform founded by a practicing colon & rectal surgeon.
 
+## Status
+
+Last reviewed: September 2026 · release v2026.09
+
 Stack: pure HTML + CSS + a small JS handler. No build step. Deployed on Vercel.
 
 ## Files
