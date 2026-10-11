@@ -4,7 +4,7 @@ Static coming-soon page for **GutReno.com** — a gut health and microbiome educ
 
 ## Status
 
-Last reviewed: September 2026 · release v2026.09
+Last reviewed: October 2026 · release v2026.10
 
 Stack: pure HTML + CSS + a small JS handler. No build step. Deployed on Vercel.
 
@@ -67,3 +67,11 @@ Point `GutReno.com` A/CNAME to Vercel (`cname.vercel-dns.com`). Add the domain i
 ## Editing copy
 
 All copy lives in `index.html`. Search for the section you want and edit. No build, no framework, no CMS — just save and push.
+
+## Work with SkynetLabs
+
+Built by [Waseem Nasir](https://www.skynetjoe.com/?utm_source=github&utm_medium=readme&utm_campaign=gutreno-prelaunch) at SkynetLabs — n8n + AI automation for small businesses.
+
+- Hire on Fiverr: https://www.fiverr.com/agencies/skynetjoellc
+- Hire on Upwork: https://www.upwork.com/freelancers/muhammadwaseemnasir
+- Book a free call: https://calendly.com/skynetlabs/schedule-a-free-consultation
